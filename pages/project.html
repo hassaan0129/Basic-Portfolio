@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project — Hamza Mudassir</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body class="project-page">
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav__logo">
+      <a href="../index.html">Hamza Mudassir</a>
+    </div>
+    <button class="nav__hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+    <div class="nav__menu" id="navMenu">
+      <a href="../index.html" class="nav__link active">Work</a>
+      <a href="../about.html" class="nav__link">About</a>
+      <a href="mailto:youremail@gmail.com" class="nav__link">Contact</a>
+    </div>
+    <div class="nav__socials">
+      <a href="https://linkedin.com/in/yourprofile" target="_blank" aria-label="LinkedIn">in</a>
+      <a href="https://instagram.com/yourhandle" target="_blank" aria-label="Instagram">ig</a>
+    </div>
+  </nav>
+
+  <main class="project-main">
+
+    <!-- BACK -->
+    <a href="../index.html" class="back-btn">← Back</a>
+
+    <!-- PROJECT HEADER -->
+    <div class="project-header" id="projectHeader">
+      <h1 class="project-title" id="projectTitle">Loading...</h1>
+      <p class="project-meta" id="projectMeta"></p>
+    </div>
+
+    <!-- VIDEO PLAYER -->
+    <div class="video-wrap" id="videoWrap">
+      <!-- Vimeo embed goes here — swap iframe src with your Vimeo link -->
+      <div class="video-placeholder" id="videoPlaceholder">
+        <div class="video-placeholder__inner">
+          <p>Replace this with your Vimeo embed</p>
+          <p class="video-placeholder__hint">Paste your iframe embed code in js/projects.js</p>
+        </div>
+      </div>
+      <div id="videoEmbed"></div>
+    </div>
+
+    <!-- PREV / NEXT -->
+    <div class="project-nav">
+      <a href="#" class="project-nav__btn" id="prevBtn">← Prev</a>
+      <a href="#" class="project-nav__btn" id="nextBtn">Next →</a>
+    </div>
+
+    <!-- THUMBNAIL STRIP -->
+    <div class="thumb-strip" id="thumbStrip"></div>
+
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Hamza Mudassir</span>
+    <span>AI UGC · VSL · Motion Graphics</span>
+  </footer>
+
+  <script src="../js/projects.js"></script>
+  <script src="../js/project-page.js"></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hamza Mudassir — Video Editor</title>
+  <meta name="description" content="AI UGC Ads, VSL Editing & Motion Graphics for DTC Brands." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav__logo">
+      <a href="index.html">Hamza Mudasir
+    </div>
+    <button class="nav__hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+    <div class="nav__menu" id="navMenu">
+      <a href="index.html" class="nav__link active">Work</a>
+      <a href="about.html" class="nav__link">About</a>
+      <a href="mailto:youremail@gmail.com" class="nav__link">Contact</a>
+    </div>
+    <div class="nav__socials">
+      <a href="https://linkedin.com/in/yourprofile" target="_blank" aria-label="LinkedIn">in</a>
+      <a href="https://instagram.com/yourhandle" target="_blank" aria-label="Instagram">ig</a>
+    </div>
+  </nav>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <!-- HERO TEXT -->
+    <header class="hero">
+      <p class="hero__eyebrow">Video Editor · After Effects · DaVinci · CapCut</p>
+      <h1 class="hero__title">Ads that stop<br>the scroll.</h1>
+      <p class="hero__sub">AI UGC Ads · VSL Editing · Motion Graphics for DTC Brands</p>
+    </header>
+
+    <!-- FILTER -->
+    <div class="filter">
+      <button class="filter__btn active" data-filter="all">All</button>
+      <button class="filter__btn" data-filter="ai-ugc">AI UGC Ads</button>
+      <button class="filter__btn" data-filter="vsl">VSL</button>
+      <button class="filter__btn" data-filter="motion">Motion Graphics</button>
+    </div>
+
+    <!-- GRID -->
+    <div class="grid" id="grid">
+
+      <!-- AI UGC -->
+      <a href="pages/project.html?id=ugc-1" class="grid__item" data-category="ai-ugc">
+        <div class="grid__thumb">
+          <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800&q=80" alt="AI UGC Ad 1" loading="lazy" />
+          <div class="grid__overlay">
+            <span class="grid__cat">AI UGC Ad</span>
+            <span class="grid__title">Skincare Brand · Hook Recut</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="pages/project.html?id=ugc-2" class="grid__item" data-category="ai-ugc">
+        <div class="grid__thumb">
+          <img src="https://images.unsplash.com/photo-1526045612212-70caf35c14df?w=800&q=80" alt="AI UGC Ad 2" loading="lazy" />
+          <div class="grid__overlay">
+            <span class="grid__cat">AI UGC Ad</span>
+            <span class="grid__title">Supplement Brand · CTA Edit</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- VSL -->
+      <a href="pages/project.html?id=vsl-1" class="grid__item" data-category="vsl">
+        <div class="grid__thumb">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=800&q=80" alt="VSL 1" loading="lazy" />
+          <div class="grid__overlay">
+            <span class="grid__cat">VSL</span>
+            <span class="grid__title">Funnel VSL · Pacing & Arc</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="pages/project.html?id=vsl-2" class="grid__item" data-category="vsl">
+        <div class="grid__thumb">
+          <img src="https://images.unsplash.com/photo-1536240478700-b869ad10e2c4?w=800&q=80" alt="VSL 2" loading="lazy" />
+          <div class="grid__overlay">
+            <span class="grid__cat">VSL</span>
+            <span class="grid__title">Course Launch VSL · Full Edit</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- MOTION -->
+      <a href="pages/project.html?id=motion-1" class="grid__item" data-category="motion">
+        <div class="grid__thumb">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800&q=80" alt="Motion 1" loading="lazy" />
+          <div class="grid__overlay">
+            <span class="grid__cat">Motion Graphics</span>
+            <span class="grid__title">Product Ad · Kinetic Type</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="pages/project.html?id=motion-2" class="grid__item" data-category="motion">
+        <div class="grid__thumb">
+          <img src="https://images.unsplash.com/photo-1574717024553-21b5f1a31b5c?w=800&q=80" alt="Motion 2" loading="lazy" />
+          <div class="grid__overlay">
+            <span class="grid__cat">Motion Graphics</span>
+            <span class="grid__title">Brand Intro · After Effects</span>
+          </div>
+        </div>
+      </a>
+
+    </div><!-- /grid -->
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <span>© 2026 Hamza Mudassir</span>
+    <span>AI UGC · VSL · Motion Graphics</span>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
